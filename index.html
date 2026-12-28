@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detecta el engaño | Simulación educativa</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #102d3a; background: #f1f7f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.55; }
+    header { background: #103b49; color: white; padding: 3rem 1.5rem; }
+    .wrap { width: min(960px, 100%); margin: auto; }
+    h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.1; margin: .7rem 0; }
+    h2 { line-height: 1.2; }
+    .eyebrow { color: #a9f1d4; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    main { padding: 2rem 1.5rem 4rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.25rem; }
+    .card { background: white; border: 1px solid #c9ddd7; border-radius: 16px; padding: 1.5rem; box-shadow: 0 10px 24px #103b490d; }
+    .badge { display: inline-block; background: #ffe0d0; color: #87391c; border-radius: 999px; padding: .2rem .7rem; font-weight: 700; }
+    blockquote { margin: 1rem 0; padding: 1rem; border-left: 4px solid #d56940; background: #fff7f1; }
+    details { border-top: 1px solid #d7e4df; padding: 1rem 0; }
+    summary { cursor: pointer; color: #145d51; font-weight: 700; }
+    summary:focus-visible { outline: 3px solid #087a70; outline-offset: 3px; }
+    .note { color: #42615f; font-size: .92rem; }
+    footer { color: #42615f; padding-top: 2rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Simulación educativa · Sin datos reales</p>
+      <h1>Detecta el engaño</h1>
+      <p>Aprende a reconocer señales de phishing antes de actuar.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <p>Lee cada ejemplo ficticio y abre las pistas. No introduzcas contraseñas ni datos personales.</p>
+    <div class="grid">
+      <article class="card">
+        <span class="badge">Ejemplo ficticio 1</span>
+        <h2>Urgencia inesperada</h2>
+        <blockquote>«Tu cuenta será suspendida hoy. Actúa de inmediato».</blockquote>
+        <details><summary>Ver pistas y acción segura</summary>
+          <p>La presión de tiempo busca impedir que verifiques. No sigas instrucciones del mensaje; consulta el servicio por un canal conocido.</p>
+        </details>
+      </article>
+      <article class="card">
+        <span class="badge">Ejemplo ficticio 2</span>
+        <h2>Petición de un código</h2>
+        <blockquote>«Envíame el código que acabas de recibir».</blockquote>
+        <details><summary>Ver pistas y acción segura</summary>
+          <p>Un código de acceso es privado. No lo compartas; verifica la identidad por otro canal y reporta el mensaje.</p>
+        </details>
+      </article>
+    </div>
+    <section>
+      <h2>Antes de actuar</h2>
+      <p>Detente, verifica por un canal independiente y reporta el mensaje. Si ya compartiste una clave, cámbiala y revisa la seguridad de tu cuenta.</p>
+    </section>
+    <footer>Maqueta educativa local. No solicita, guarda ni transmite datos.</footer>
+  </main>
+</body>
+</html>
